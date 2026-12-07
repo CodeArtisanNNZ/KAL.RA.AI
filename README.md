@@ -84,3 +84,7 @@ database is ignored by Git, so private memories are not uploaded to GitHub.
 ```powershell
 python -m unittest discover -s tests -v
 ```
+
+## Architecture
+
+[Components, data flow and maintenance notes](ARCHITECTURE.md)
